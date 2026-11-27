@@ -56,7 +56,7 @@ pip install --upgrade pip
 pip install python-telegram-bot==20.*  # совместимая версия
 
 # 3. Склонируйте репозиторий
-git clone https://github.com/yourusername/Termux.git
+git clone https://github.com/Matthew-Guba/Termux.git
 cd Termux
 
 # 4. Установите зависимости проекта (если добавлены в requirements.txt)
